@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "reviewed_by": "COORD-976",
+  "baseline": "origin/dev 23e5d673",
+  "review_scope": "family-level review of each exact file set; not a line-by-line review",
+  "entries": [
+    {
+      "files": [
+        "coord/engine/scripts/cli.js"
+      ],
+      "reason": "Reviewed by COORD-976 at baseline origin/dev 23e5d673: CLI flag tables repeated between cli.js and lifecycle-flags.js (ARCH-AUDIT-2026-11-13 F-04). Accepted at baseline; simplification candidate."
+    },
+    {
+      "files": [
+        "coord/engine/scripts/cli.js",
+        "coord/engine/scripts/lifecycle-flags.js"
+      ],
+      "reason": "Reviewed by COORD-976 at baseline origin/dev 23e5d673: CLI flag tables repeated between cli.js and lifecycle-flags.js (ARCH-AUDIT-2026-11-13 F-04). Accepted at baseline; simplification candidate."
+    },
+    {
+      "files": [
+        "coord/engine/scripts/insight-reports.js",
+        "coord/engine/scripts/summary-tiers.js"
+      ],
+      "reason": "Reviewed by COORD-976 at baseline origin/dev 23e5d673: Repeated block within or across these modules, reviewed at family level at baseline origin/dev 23e5d673. Accepted; re-review if it grows."
+    },
+    {
+      "files": [
+        "coord/engine/scripts/prompt-coverage.js",
+        "coord/engine/scripts/ticket-commands.js"
+      ],
+      "reason": "Reviewed by COORD-976 at baseline origin/dev 23e5d673: Governance ticket and plan modules with repeated blocks (ARCH-AUDIT-2026-11-13 F-19 family). Accepted at baseline; candidate for extraction."
+    },
+    {
+      "files": [
+        "coord/engine/scripts/ticket-commands.js"
+      ],
+      "reason": "Reviewed by COORD-976 at baseline origin/dev 23e5d673: Governance ticket and plan modules with repeated blocks (ARCH-AUDIT-2026-11-13 F-19 family). Accepted at baseline; candidate for extraction."
+    }
+  ]
+}

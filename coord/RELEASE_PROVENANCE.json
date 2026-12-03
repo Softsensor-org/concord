@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "artifact": "softsensor-concord",
+  "cut": "Community",
+  "donor_commit": "99c586db3f3787e1be6818054730fd79f2e8d985",
+  "donor_commit_short": "99c586db3",
+  "donor_branch": "concord-public-release",
+  "donor_mode": "donor-branch",
+  "donor_tag": "cut/community/99c586db3f37",
+  "donor_tree_state": "clean",
+  "build_timestamp": "2026-12-03T15:05:31Z",
+  "builder": "release/build-public-release.sh",
+  "builder_version": "7",
+  "release_identity": {
+    "schema_version": 1,
+    "engine_version": "0.2.0-rc.2",
+    "manifest_version": "2026-08-12-coord-669-prodloc-ratchet",
+    "manifest_fingerprint": {
+      "sha256": "7a4be98052e4124218e1a004ce5283b1913c165b45217dcbb8756f60cf67421c",
+      "bytes": 944392
+    }
+  }
+}

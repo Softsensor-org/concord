@@ -1,0 +1,85 @@
+name: Community pull request tests
+on: pull_request
+permissions:
+  contents: read
+
+jobs:
+  test:
+    if: github.repository == 'Softsensor-org/concord'
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        node: [22]
+        shard: [1, 2, 3, 4, 5, 6, 7, 8]
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+          path: candidate
+      - name: Check out the trusted Community gate
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          ref: ${{ github.event.pull_request.base.sha }}
+          path: controller
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: ${{ matrix.node }}
+      - name: Run assigned suites
+        env:
+          BASE: ${{ github.event.pull_request.base.sha }}
+          SHARD: ${{ matrix.shard }}
+        working-directory: candidate
+        run: |
+          env -i PATH="$PATH" HOME="$HOME" LANG=C.UTF-8 CI=true \
+            node ../controller/scripts/community-pr-ci.js worker "$RUNNER_TEMP/evidence" "$BASE" "$SHARD"
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: worker-${{ matrix.node }}-${{ matrix.shard }}
+          path: ${{ runner.temp }}/evidence
+          if-no-files-found: error
+          retention-days: 1
+
+  coverage:
+    needs: test
+    if: always() && github.repository == 'Softsensor-org/concord'
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        node: [22]
+    steps:
+      - name: Require successful workers
+        env:
+          MATRIX_RESULT: ${{ needs.test.result }}
+        run: test "$MATRIX_RESULT" = success
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+          path: candidate
+      - name: Check out the trusted Community gate
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          ref: ${{ github.event.pull_request.base.sha }}
+          path: controller
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: ${{ matrix.node }}
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093
+        with:
+          pattern: worker-${{ matrix.node }}-*
+          path: ${{ runner.temp }}/workers
+      - name: Verify every shard and merged coverage
+        env:
+          BASE: ${{ github.event.pull_request.base.sha }}
+        working-directory: candidate
+        run: node ../controller/scripts/community-pr-ci.js aggregate "$RUNNER_TEMP/workers" "$BASE"
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: coverage-${{ matrix.node }}
+          path: ${{ runner.temp }}/community-coverage.json
+          if-no-files-found: error

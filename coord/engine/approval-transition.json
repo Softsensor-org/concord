@@ -1,0 +1,7 @@
+{
+  "schema_version": 1,
+  "adr": "ADR-0031",
+  "superseded_by": "ADR-0033",
+  "description": "Retired by ADR 0033 (COORD-1085). The engine no longer reads this file: when no signed approval record exists, a non-empty --human-admin-override reason is the approval for every verb, journaled as override_without_session. Kept only because agents cannot delete files; safe to remove.",
+  "window_ends_at": null
+}

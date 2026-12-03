@@ -1,0 +1,55 @@
+TAP version 13
+# Subtest: COORD-924: a T0/T1 selected-suite run with a valid manifest is accepted as repo-gate evidence
+ok 1 - COORD-924: a T0/T1 selected-suite run with a valid manifest is accepted as repo-gate evidence
+  ---
+  duration_ms: 133.886265
+  ...
+# Subtest: COORD-924: T2 changes need the full gate; a selected-suite run is refused
+ok 2 - COORD-924: T2 changes need the full gate; a selected-suite run is refused
+  ---
+  duration_ms: 56.289324
+  ...
+# Subtest: COORD-924: a full-run comparison journals a miss, suspends its category and lists it for refinement
+ok 3 - COORD-924: a full-run comparison journals a miss, suspends its category and lists it for refinement
+  ---
+  duration_ms: 101.323965
+  ...
+# Subtest: COORD-950: kill after a real workspace merge commit is recorded: recovery journals the merge so the COORD-706 reader recovers its SHA, and the retry never merges again
+ok 4 - COORD-950: kill after a real workspace merge commit is recorded: recovery journals the merge so the COORD-706 reader recovers its SHA, and the retry never merges again
+  ---
+  duration_ms: 834.32789
+  ...
+# Subtest: COORD-915: two sessions racing the first claim in an empty domain produce exactly one holder and one grant
+ok 5 - COORD-915: two sessions racing the first claim in an empty domain produce exactly one holder and one grant
+  ---
+  duration_ms: 6715.08627
+  ...
+# Subtest: COORD-915: two sessions racing the first integration verb in an empty domain produce exactly one holder and one grant
+ok 6 - COORD-915: two sessions racing the first integration verb in an empty domain produce exactly one holder and one grant
+  ---
+  duration_ms: 6956.222629
+  ...
+# Subtest: COORD-617: an existing version with different bytes is refused before publish
+ok 7 - COORD-617: an existing version with different bytes is refused before publish
+  ---
+  duration_ms: 4.092216
+  ...
+# Subtest: COORD-617: first publication is accepted only after registry integrity verification
+ok 8 - COORD-617: first publication is accepted only after registry integrity verification
+  ---
+  duration_ms: 1.202991
+  ...
+# Subtest: COORD-887: the verify script applies with the release tree's engine and checks every acceptance step
+ok 9 - COORD-887: the verify script applies with the release tree's engine and checks every acceptance step
+  ---
+  duration_ms: 4.764691
+  ...
+1..9
+# tests 9
+# suites 0
+# pass 9
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 14342.079914

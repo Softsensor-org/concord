@@ -1,0 +1,155 @@
+{
+  "description": "COORD-1099: the recorded change set of PR 428 (git diff --name-status --no-renames f81e3fef8 968f56984): status and path only.",
+  "base": "f81e3fef8684470b046551df615d7d398e4be75a",
+  "head": "968f56984",
+  "changes": [
+    {
+      "status": "M",
+      "path": "coord/GOVERNANCE.md"
+    },
+    {
+      "status": "M",
+      "path": "coord/TEMPLATE_SYNC_MANIFEST.json"
+    },
+    {
+      "status": "M",
+      "path": "coord/VERB_CONTRACT.md"
+    },
+    {
+      "status": "M",
+      "path": "coord/engine-pin.json"
+    },
+    {
+      "status": "M",
+      "path": "coord/engine/architecture-ratchet.json"
+    },
+    {
+      "status": "M",
+      "path": "coord/engine/docs/GUARD_REGISTRY.md"
+    },
+    {
+      "status": "M",
+      "path": "coord/engine/governance-guards.json"
+    },
+    {
+      "status": "M",
+      "path": "coord/engine/scripts/cli-surface.test.js"
+    },
+    {
+      "status": "M",
+      "path": "coord/engine/scripts/cli.js"
+    },
+    {
+      "status": "M",
+      "path": "coord/engine/scripts/command-declaration.js"
+    },
+    {
+      "status": "M",
+      "path": "coord/engine/scripts/command-declaration.test.js"
+    },
+    {
+      "status": "M",
+      "path": "coord/engine/scripts/directory-locks.test.js"
+    },
+    {
+      "status": "M",
+      "path": "coord/engine/scripts/doctor-report.js"
+    },
+    {
+      "status": "M",
+      "path": "coord/engine/scripts/doctor-report.test.js"
+    },
+    {
+      "status": "M",
+      "path": "coord/engine/scripts/dry-run-policy.test.js"
+    },
+    {
+      "status": "M",
+      "path": "coord/engine/scripts/governance-mcp.js"
+    },
+    {
+      "status": "M",
+      "path": "coord/engine/scripts/governance-mcp.test.js"
+    },
+    {
+      "status": "M",
+      "path": "coord/engine/scripts/integration-authority.js"
+    },
+    {
+      "status": "M",
+      "path": "coord/engine/scripts/integration-authority.test.js"
+    },
+    {
+      "status": "M",
+      "path": "coord/engine/scripts/landing-gh.js"
+    },
+    {
+      "status": "M",
+      "path": "coord/engine/scripts/landing-gh.test.js"
+    },
+    {
+      "status": "M",
+      "path": "coord/engine/scripts/lifecycle-help.js"
+    },
+    {
+      "status": "M",
+      "path": "coord/engine/scripts/lifecycle-help.test.js"
+    },
+    {
+      "status": "M",
+      "path": "coord/engine/scripts/lifecycle.js"
+    },
+    {
+      "status": "M",
+      "path": "coord/engine/scripts/test-git-fixture.js"
+    },
+    {
+      "status": "M",
+      "path": "coord/engine/scripts/test-git-fixture.test.js"
+    },
+    {
+      "status": "M",
+      "path": "coord/engine/scripts/verb-flag-parity.test.js"
+    },
+    {
+      "status": "A",
+      "path": "coord/engine/scripts/workspace-release-cli.test.js"
+    },
+    {
+      "status": "A",
+      "path": "coord/engine/scripts/workspace-release-command.js"
+    },
+    {
+      "status": "A",
+      "path": "coord/engine/scripts/workspace-release-command.test.js"
+    },
+    {
+      "status": "A",
+      "path": "coord/engine/scripts/workspace-release-probes.js"
+    },
+    {
+      "status": "A",
+      "path": "coord/engine/scripts/workspace-release-probes.test.js"
+    },
+    {
+      "status": "A",
+      "path": "coord/engine/scripts/workspace-release.js"
+    },
+    {
+      "status": "A",
+      "path": "coord/engine/scripts/workspace-release.test.js"
+    },
+    {
+      "status": "M",
+      "path": "coord/engine/scripts/worktree-ops.js"
+    },
+    {
+      "status": "M",
+      "path": "coord/engine/scripts/worktree-ops.test.js"
+    },
+    {
+      "status": "M",
+      "path": "release/suite-inventory.json"
+    }
+  ]
+}

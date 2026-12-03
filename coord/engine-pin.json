@@ -1,0 +1,16 @@
+{
+  "schema_version": 2,
+  "pinned_at": "2026-12-03T15:05:31Z",
+  "manifest_version": "2026-08-12-coord-669-prodloc-ratchet",
+  "manifest_fingerprint": {
+    "sha256": "7a4be98052e4124218e1a004ce5283b1913c165b45217dcbb8756f60cf67421c",
+    "bytes": 944392
+  },
+  "engine_tree": {
+    "path": "coord/engine",
+    "algo": "coord-tree-v1+sha256",
+    "sha256": "b15638c13f2cdb7949b81fea6b6821beb744eddee6490fb3a3370a6c335e02ad",
+    "content_sha256": "28ccb8a2051caf58df9ce3ea16d57edfc362b81a94b58ccbdda62686e0d68361",
+    "entries": 908
+  }
+}
